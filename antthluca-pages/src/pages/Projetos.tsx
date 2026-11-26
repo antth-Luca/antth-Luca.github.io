@@ -1,7 +1,7 @@
 import { useEffect, useState } from "react"
 import { CONFIG } from "../config"
 import Badge from "../components/Badge"
-import { ArrowUpRight, Cat, CloudUpload, Flame, Gamepad2, ShieldAlert, Square, SquareCheckBig } from "lucide-react"
+import { ArrowUpRight, Cat, CloudUpload } from "lucide-react"
 
 interface ProjectData {
     title: string
@@ -20,7 +20,6 @@ export default function Projetos() {
     const [featuredProjs, setFeaturedProjs] = useState<ProjectData[]>([]);
     const [plannedProjs, setPlannedProjs] = useState<ProjectData[]>([]);
     const [loading, setLoading] = useState<boolean>(true);
-    const [ currentTab, setCurrentTab ] = useState<"beta" | "versoes">("beta")
 
     useEffect(() => {
         document.title = `Projetos${CONFIG.APP_NAME}`
