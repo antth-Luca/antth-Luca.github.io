@@ -9,7 +9,8 @@
         "title": "FlexCNES",
         "description": "Assistente de preenchimento de fichas e planilha CNES.",
         "category": "contribuição",
-        "github": "https://github.com/antth-Luca/FlexCNES"
+        "github": "https://github.com/antth-Luca/FlexCNES",
+        "deploy": "https://github.com/antth-Luca/FlexCNES/releases"
     },
     {
         "title": "Red Reign",
